@@ -1,0 +1,16 @@
+NOMBRES DE LAS FOTOS DE SERVICIOS
+=================================
+Guarda cada foto en ESTA carpeta (assets/img/services/) con estos nombres exactos (.jpg, en minusculas):
+
+  construction-final-cleaning.jpg   ->  Construction Final Cleaning
+  night-janitorial.jpg   ->  Night Janitorial Services
+  pressure-washing.jpg   ->  Pressure Washing
+  parking-lot-sweeping.jpg   ->  Parking Lot Sweeping
+  day-night-porter.jpg   ->  Day & Night Porter Services
+  floor-cleaning.jpg   ->  Floor Cleaning & Maintenance
+  warehouse-move-in-out.jpg   ->  Warehouse Move-In / Move-Out Services
+  commercial-window-cleaning.jpg   ->  Commercial Window Cleaning
+
+Recomendado: horizontal, 1200 x 825 px aprox., menos de 300 KB (puedes comprimir en squoosh.app).
+Si falta una foto, la tarjeta muestra un icono con degradado verde en su lugar.
+Si tus fotos son .png o .webp, avisame y cambio la extension.
