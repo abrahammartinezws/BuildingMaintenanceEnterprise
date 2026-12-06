@@ -46,7 +46,7 @@ window.BME_CONFIG = Object.freeze({
     lastSlot: "16:00",
     stepMinutes: 30,
     // Visit length used for the calendar event (minutes)
-    defaultDuration: 30,
+    defaultDuration: 120,
     // Availability API (Cloudflare Pages Functions + KV). Leave as is.
     api: "/api"
   },
