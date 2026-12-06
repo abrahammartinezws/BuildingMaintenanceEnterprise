@@ -16,11 +16,11 @@
    ===================================================================== */
 window.BME_CONFIG = Object.freeze({
   emailjs: {
-    publicKey: "YOUR_EMAILJS_PUBLIC_KEY",      // Account > General > Public Key
-    serviceId: "YOUR_EMAILJS_SERVICE_ID",      // Email Services > (Outlook) > Service ID
+    publicKey: "a6ER8xppA_tPWXVhn",      // Account > General > Public Key
+    serviceId: "service_ex4fxgl",      // Email Services > (Outlook) > Service ID
     templates: {
-      office: "YOUR_TEMPLATE_ID_OFFICE",       // Contact + Booking -> Yaneth
-      hr: "YOUR_TEMPLATE_ID_HR"                // Job applications -> HR
+      office: "template_8ww593c",       // Contact + Booking -> Yaneth
+      hr: "template_kzsvsse"                // Job applications -> HR
     }
   },
 
