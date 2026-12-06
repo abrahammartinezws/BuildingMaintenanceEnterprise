@@ -1,0 +1,37 @@
+{
+  "routes": [
+    {
+      "routePath": "/api/availability",
+      "mountPath": "/api",
+      "method": "GET",
+      "module": [
+        "api/availability.js:onRequestGet"
+      ]
+    },
+    {
+      "routePath": "/api/book",
+      "mountPath": "/api",
+      "method": "POST",
+      "module": [
+        "api/book.js:onRequestPost"
+      ]
+    },
+    {
+      "routePath": "/api/release",
+      "mountPath": "/api",
+      "method": "GET",
+      "module": [
+        "api/release.js:onRequestGet"
+      ]
+    },
+    {
+      "routePath": "/api/book",
+      "mountPath": "/api",
+      "method": "",
+      "module": [
+        "api/book.js:onRequest"
+      ]
+    }
+  ],
+  "baseURL": "/"
+}
